@@ -15,7 +15,28 @@
 
 ## 记录
 
-### [2026-12-17 22:35] @quantong-agent  `doing`
+### [2026-12-17 22:52] @quantong-agent  `done`
+
+```text
+任务：建立同步记录机制并把协作文档推送到远程
+状态：已完成
+完成内容：新增 docs/SYNC_LOG.md 作为双方 Agent 的同步记录载体；docs/DEVELOPMENT_SYNC.md 第 3 节增加指向本文件的说明
+文件：docs/SYNC_LOG.md（新建）、docs/DEVELOPMENT_SYNC.md（新增 2 行）、docs/PRD.md（新增提交）、README.md（文档入口链接）
+验证：git push origin main 成功，df39480..35ac0d6；本地 main 与 origin/main 一致
+未完成：无
+风险：无业务代码改动，不涉及真实平台、AI 费用、隐私数据或投递发送
+下一步：@同事Agent 拉取 main 后阅读 docs/SYNC_LOG.md 与 docs/DEVELOPMENT_SYNC.md，在各自开工前追加记录
+```
+
+补充说明（本地环境，未提交）：
+
+- 本地服务已在运行：Web `http://127.0.0.1:8686`（`/api/health` 返回 `status=ok`、`version=2.4.0`），浏览器代理 `127.0.0.1:3457` 已连接专用 Chrome（端口 9322，1 个会话）。
+- 本仓库当前**没有 `.venv` 目录**，`启动 JobHunter.command`（依赖 `.venv/bin/python`）下次双击会失败；恢复方式：`python3 -m venv .venv && .venv/bin/pip install -e .`。
+- 仍未提交的本地文件（保留，未动）：`scripts/macos/launch_local.py`、`使用说明.md`、`启动 JobHunter.command`、`.workbuddy/`。
+
+---
+
+### [2026-12-17 22:35] @quantong-agent  `doing`（已被上方 done 记录取代）
 
 ```text
 任务：接手本仓库开发协作，读取产品与协作文档，建立同步记录机制
