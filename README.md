@@ -29,7 +29,7 @@
 
 **BossHunter** 帮助集中求职的用户减少重复搜索、筛选和沟通准备，把最终投递决定留给本人。所有投递必须先经过人工确认，不会在未经确认时发送。
 
-[观看产品演示](docs/demo/JD猎手_AI求职_BossHunter_产品功能演示.mp4) · [完整上手指南](docs/QUICKSTART.md) · [提交问题](https://github.com/shengjidaguai-china/BossHunter/issues)
+[观看产品演示](docs/demo/JD猎手_AI求职_BossHunter_产品功能演示.mp4) · [完整上手指南](docs/QUICKSTART.md) · [产品说明与页面功能](docs/PRD.md) · [开发协作与 Agent 同步](docs/DEVELOPMENT_SYNC.md) · [提交问题](https://github.com/shengjidaguai-china/BossHunter/issues)
 
 > [!WARNING]
 > 自动化操作招聘平台存在账号限制或封禁风险。本项目仅供学习、研究和个人求职效率提升；请遵守平台规则，保持低频，并自行承担使用风险。项目与任何招聘平台及其关联公司不存在隶属、合作或背书关系。
